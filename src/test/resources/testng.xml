@@ -1,0 +1,10 @@
+<suite name="AllTests">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+    <test name="CheckoutTests">
+        <classes>
+            <class name="tests.CheckOutTest"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,40 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test results / reports
+surefire-reports/
+failsafe-reports/
+allure-results/
+allure-report/
+
+# Temporary / local files
+*.tmp
+*.swp
+*.bak
+
+# Environment / secrets
+.env
+*.key
+*.jks
+
